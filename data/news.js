@@ -1,4 +1,5 @@
 const NEWS_DATA = [
+    { date: "Dec 2026", text: 'Our paper <a href="https://cxcscmu.github.io/IdeaTaste/">IdeaTaste</a> has been accepted by ICLR 2027 🎉 See you in San Francisco in April!' },
     { date: "Nov 2026", text: 'New paper: <a href="https://cxcscmu.github.io/IdeaTaste/">IdeaTaste</a> 💡 Do LLMs share the research taste of human researchers? Check it out for some interesting findings, or <a href="https://cxcscmu.github.io/IdeaTaste/#video">watch the 1-min overview video</a>! 🎬' },
     { date: "Oct 2026", text: 'New survey: <a href="https://empathyang.github.io/Proactive-AI-for-Superintelligent-Agents/classic/">Proactive AI for Superintelligent Agents</a> 🙋, with collaborators from UIUC, Google, Stanford, Berkeley, and CMU. We break proactive agents down into six key abilities and compare how much they act on their own with how much freedom they are given, across 13 domains. 🙌' },
     { date: "Aug 2026", text: 'Excited to be awarded the CMU Presidential Fellowship in LTI! 🎉' },

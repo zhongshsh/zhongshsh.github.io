@@ -8,7 +8,7 @@ const PUBLICATIONS_DATA = [
         title: "IdeaTaste: Do LLMs Share the Research Taste of Human Researchers?",
         group: "measure",
         authors: "<em>Shanshan Zhong</em>, Chen Xu, Jingjie Ning, Zhengzhong Liu, Aviral Kumar, Chenyan Xiong",
-        venue: "Preprint",
+        venue: "ICLR 2027",
         links: [
             { label: "Homepage", url: "https://cxcscmu.github.io/IdeaTaste/" },
             { label: "Paper", url: "https://arxiv.org/pdf/2611.03424" },

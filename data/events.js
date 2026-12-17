@@ -1,5 +1,6 @@
 // ---- Upcoming events (chronological, soonest first) ----
 const EVENTS_DATA = [
+    { date: "Apr 2027", text: 'I will be at ICLR 2027 in San Francisco presenting <a href="https://cxcscmu.github.io/IdeaTaste/">IdeaTaste</a>. Feel free to say hi!' },
 ];
 
 // ---- Past events (reverse-chronological, most recent first) ----
