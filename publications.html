@@ -51,7 +51,7 @@
 
     <section class="section">
         <h2>Publications</h2>
-        <p style="margin-bottom:20px;">* denotes co-first author. See also my <a href="https://scholar.google.com/citations?user=0htBiCEAAAAJ" target="_blank">Google Scholar</a>.</p>
+        <p style="margin-bottom:20px;">First- and co-first-author papers (* denotes co-first author). For the full list, see <a href="https://scholar.google.com/citations?user=0htBiCEAAAAJ" target="_blank">Google Scholar</a>.</p>
         <div id="all-publications"></div>
     </section>
 
@@ -62,7 +62,11 @@
 <script>
 const container = document.getElementById('all-publications');
 let currentYear = null;
-ALL_PUBLICATIONS_DATA.forEach(item => {
+// Only first-author or co-first-author papers.
+const ME = '<em>Shanshan Zhong</em>';
+const isFirstOrCoFirst = item => item.authors.startsWith(ME) || item.authors.includes(ME + '*');
+const firstAuthorPubs = ALL_PUBLICATIONS_DATA.filter(isFirstOrCoFirst);
+firstAuthorPubs.filter(item => !item.earlier).forEach(item => {
     if (item.year !== currentYear) {
         currentYear = item.year;
         container.insertAdjacentHTML('beforeend', `<h3 class="pub-year">${currentYear}</h3><div class="pub-container" data-year="${currentYear}"></div>`);
@@ -93,6 +97,19 @@ ALL_PUBLICATIONS_DATA.forEach(item => {
             </div>
         </div>`);
 });
+
+// Earlier Work: papers before the Ph.D. that are not about language models, as one compact line.
+const earlier = firstAuthorPubs.filter(item => item.earlier).sort((a, b) => a.earlierRank - b.earlierRank);
+if (earlier.length) {
+    const earlierHtml = earlier.map(item => {
+        const link = (item.links || []).find(l => l && l.url);
+        return link ? `<a href="${link.url}" target="_blank">${item.earlier}</a>` : item.earlier;
+    }).join(' · ');
+    container.insertAdjacentHTML('beforeend', `
+        <h3 class="pub-year">Earlier Work</h3>
+        <p style="color:var(--text-muted); margin-bottom:8px;">Other first- and co-first-author papers before my Ph.D., on attention modules, multimodal learning, and recommender systems.</p>
+        <p>${earlierHtml}</p>`);
+}
 </script>
 <script src="data/theme.js"></script>
 </body>

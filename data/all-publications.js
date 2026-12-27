@@ -68,6 +68,7 @@ const ALL_PUBLICATIONS_DATA = [
     {
         year: 2026,
         img: "assets/img/publication_preview/zhong20254d.png",
+        earlier: "4D-Animal (WACV’26)", earlierRank: 1,
         title: "4D-Animal: Freely Reconstructing Animatable 3D Animals from Videos",
         authors: "<em>Shanshan Zhong</em>, Jiawei Peng, Zehan Zheng, Zhongzhan Huang, Wufei Ma, Guofeng Zhang, Qihao Liu, Alan Yuille, Jieneng Chen",
         venue: "WACV 2026",
@@ -90,6 +91,7 @@ const ALL_PUBLICATIONS_DATA = [
     {
         year: 2025,
         img: "assets/img/publication_preview/zhao2025dvib.png",
+        earlier: "DVIB (WWW’25)", earlierRank: 2,
         title: "DVIB: Towards Robust Multimodal Recommender Systems via Variational Information Bottleneck Distillation",
         authors: "Wenkuan Zhao*, <em>Shanshan Zhong</em>*, Yifan Liu, Wushao Wen, Jinghui Qin, Mingfu Liang, Zhongzhan Huang",
         venue: "WWW 2025",
@@ -101,6 +103,7 @@ const ALL_PUBLICATIONS_DATA = [
     {
         year: 2024,
         img: "assets/img/publication_preview/zhong2023asr.png",
+        earlier: "Stripe Attention (ECCV’24)", earlierRank: 3,
         title: "Stripe Observation Guided Inference Cost-Free Attention Mechanism",
         authors: "Zhongzhan Huang*, <em>Shanshan Zhong</em>*, Wushao Wen, Jinghui Qin, Liang Lin",
         venue: "ECCV 2024",
@@ -112,6 +115,7 @@ const ALL_PUBLICATIONS_DATA = [
     {
         year: 2024,
         img: "assets/img/publication_preview/zhong2024deepam.png",
+        earlier: "DEEPAM (ICANN’24)", earlierRank: 4,
         title: "DEEPAM: Toward Deeper Attention Module in Residual Convolutional Neural Networks",
         authors: "<em>Shanshan Zhong</em>, Wushao Wen, Jinghui Qin, Zhongzhan Huang",
         venue: "ICANN 2024",
@@ -123,6 +127,7 @@ const ALL_PUBLICATIONS_DATA = [
     {
         year: 2024,
         img: "assets/img/publication_preview/zhong2024moextend.png",
+        earlier: "MoExtend (ACL SRW’24)", earlierRank: 5,
         title: "MoExtend: Tuning New Experts for Modality and Task Extension",
         authors: "<em>Shanshan Zhong</em>, Shanghua Gao, Zhongzhan Huang, Wushao Wen, Marinka Zitnik, Pan Zhou",
         venue: "ACL 2024",
@@ -134,6 +139,7 @@ const ALL_PUBLICATIONS_DATA = [
     {
         year: 2024,
         img: "assets/img/publication_preview/zhong2024mirror.png",
+        earlier: "Mirror Gradient (WWW’24)", earlierRank: 6,
         title: "Mirror Gradient: Towards Robust Multimodal Recommender Systems via Exploring Flat Local Minima",
         authors: "<em>Shanshan Zhong</em>, Zhongzhan Huang, Daifeng Li, Wushao Wen, Jinghui Qin, Liang Lin",
         venue: "WWW 2024",
@@ -166,6 +172,7 @@ const ALL_PUBLICATIONS_DATA = [
     {
         year: 2023,
         img: "assets/img/publication_preview/zhong2023esa.jpg",
+        earlier: "ESA (Neurocomputing’23)", earlierRank: 8,
         title: "ESA: Excitation-Switchable Attention for Convolutional Neural Networks",
         authors: "<em>Shanshan Zhong</em>, Zhongzhan Huang, Wushao Wen, Zhijing Yang, Jinghui Qin",
         venue: "Neurocomputing 2023",
@@ -177,6 +184,7 @@ const ALL_PUBLICATIONS_DATA = [
     {
         year: 2023,
         img: "assets/img/publication_preview/zhong2023adapter.png",
+        earlier: "SUR-adapter (ACM MM’23, Oral)", earlierRank: 7,
         title: "SUR-adapter: Enhancing Text-to-Image Pre-trained Diffusion Models with Large Language Models",
         authors: "<em>Shanshan Zhong</em>, Zhongzhan Huang, Wushao Wen, Jinghui Qin, Liang Lin",
         venue: "ACM MM 2023",
@@ -189,6 +197,7 @@ const ALL_PUBLICATIONS_DATA = [
     {
         year: 2023,
         img: "assets/img/publication_preview/zhong2023lsas.png",
+        earlier: "LSAS (ICME’23, Oral)", earlierRank: 9,
         title: "LSAS: Lightweight Sub-attention Strategy for Alleviating Attention Bias Problem",
         authors: "<em>Shanshan Zhong</em>, Wushao Wen, Jinghui Qin, Qiangpu Chen, Zhongzhan Huang",
         venue: "ICME 2023",
@@ -201,6 +210,7 @@ const ALL_PUBLICATIONS_DATA = [
     {
         year: 2023,
         img: "assets/img/publication_preview/zhong2023spem.png",
+        earlier: "SPEM (MMM’23)", earlierRank: 10,
         title: "SPEM: Self-adaptive Pooling Enhanced Attention Module for Image Recognition",
         authors: "<em>Shanshan Zhong</em>, Wushao Wen, Jinghui Qin",
         venue: "MMM 2023",
@@ -212,6 +222,7 @@ const ALL_PUBLICATIONS_DATA = [
     {
         year: 2022,
         img: "assets/img/publication_preview/zhong2022cem.png",
+        earlier: "CEM (EMNLP’22)", earlierRank: 11,
         title: "CEM: Machine-Human Chatting Handoff via Causal-Enhance Module",
         authors: "<em>Shanshan Zhong</em>, Jinghui Qin, Zhongzhan Huang, Daifeng Li",
         venue: "EMNLP 2022",
