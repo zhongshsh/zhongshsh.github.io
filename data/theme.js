@@ -1,4 +1,4 @@
-// Dark-mode toggle + footer "Last updated" stamp.
+// Dark-mode toggle + footer stamps (copyright year, "Last updated").
 // The initial theme is applied by a tiny inline script in each page's <head>
 // (prevents a flash of the wrong theme); this file wires the toggle button.
 (function () {
@@ -29,6 +29,10 @@
     });
 
     document.body.appendChild(btn);
+
+    // ---- Footer copyright year (auto — always the current year) ----
+    var yearSlot = document.querySelector('.copyright-year');
+    if (yearSlot) yearSlot.textContent = new Date().getFullYear();
 
     // ---- Footer "Last updated" (auto — reflects the HTML file's mtime) ----
     var slot = document.querySelector('.last-updated');

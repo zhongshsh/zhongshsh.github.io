@@ -2,90 +2,14 @@ const ALL_PUBLICATIONS_DATA = [
     ...PUBLICATIONS_DATA.map(item => ({ ...item, year: Number(item.venue.match(/20\d{2}/)?.[0]) || 2026 })),
     {
         year: 2026,
-        img: "assets/img/publication_preview/ling2026survey.png",
-        title: "Are We Testing Too Much? A Survey of Benchmark Compression for Efficient Evaluation of Large Language Models",
-        authors: "Guoming Ling, Yupei Lin, Zhongzhan Huang, Junxin Li, Junjie Liu, <em>Shanshan Zhong</em>, Hefeng Wu, Liang Lin",
-        venue: "Preprint",
-        links: [
-            { label: "arXiv", url: "https://arxiv.org/abs/2610.18248" },
-        ],
-    },
-    {
-        year: 2025,
-        img: "assets/img/publication_preview/huang2025routereval.png",
-        title: "RouterEval: A Comprehensive Benchmark for Routing LLMs to Explore Model-Level Scaling Up in LLMs",
-        authors: "Zhongzhan Huang, Guoming Ling, Yupei Lin, Yandong Chen, <em>Shanshan Zhong</em>, Hefeng Wu, Liang Lin",
-        venue: "EMNLP 2025 Findings",
-        links: [
-            { label: "arXiv", url: "https://arxiv.org/abs/2503.10657" },
-            { label: "Code", url: "https://github.com/MilkThink-Lab/RouterEval" },
-        ],
-    },
-    {
-        year: 2026,
-        img: "assets/img/publication_preview/yang2026proactive.webp",
-        title: "Proactive AI for Superintelligent Agents",
-        authors: "Ke Yang, Jiateng Liu, Jize Jiang, Chun Zhao, Yufan Cao, <em>Shanshan Zhong</em>, Yiyang Du, Ruixuan Liu, Xuying Ning, Dean Alvarez, Yuji Zhang, Duo Zhou, Miri Liu, Yuhao Cheng, Hanyang Chen, Rui Yang, Zifeng Wang, Hanghang Tong, Jingrui He, Chenyan Xiong, Chen-Yu Lee, Jiawei Han, ChengXiang Zhai",
-        venue: "Survey, 2026",
-        links: [
-            { label: "Homepage", url: "https://empathyang.github.io/Proactive-AI-for-Superintelligent-Agents/" },
-            { label: "Paper", url: "https://empathyang.github.io/Proactive-AI-for-Superintelligent-Agents/Proactive-AI-for-Superintelligent-Agents.pdf" },
-            { label: "Code", url: "https://github.com/EmpathYang/Proactive-AI-for-Superintelligent-Agents" },
-        ],
-    },
-    {
-        year: 2026,
-        img: "assets/img/publication_preview/ling2026agent.png",
-        title: "Agent Skills: A Data-Driven Analysis of Claude Skills for Extending Large Language Model Functionality",
-        authors: "George Ling, <em>Shanshan Zhong</em>, Richard Huang",
-        venue: "Preprint",
-        links: [
-            { label: "arXiv", url: "https://arxiv.org/abs/2602.08004" },
-        ],
-    },
-    {
-        year: 2025,
-        img: "assets/img/publication_preview/huang2025flat.png",
-        title: "Flat Local Minima for Continual Learning on Semantic Segmentation",
-        authors: "Zhongzhan Huang, Mingfu Liang, Senwei Liang, <em>Shanshan Zhong</em>",
-        venue: "MMM 2025",
-        award: "Best Paper Candidate",
-        links: [
-            { label: "Paper", url: "https://link.springer.com/chapter/10.1007/978-981-96-2054-8_29" },
-        ],
-    },
-    {
-        year: 2026,
-        img: "assets/img/publication_preview/ling2026neural.png",
-        title: "Neural Chain-of-Thought Search: Searching the Optimal Reasoning Path to Enhance Large Language Models",
-        authors: "Guoming Ling, Zhongzhan Huang, Yupei Lin, Junxin Li, <em>Shanshan Zhong</em>, Hefeng Wu, Liang Lin",
-        venue: "ACL 2026",
-        links: [
-            { label: "arXiv", url: "https://arxiv.org/abs/2601.11340" },
-            { label: "Code", url: "https://github.com/MilkThink-Lab/Neural-CoT-Search" },
-        ],
-    },
-    {
-        year: 2026,
         img: "assets/img/publication_preview/zhong20254d.png",
         earlier: "4D-Animal (WACV’26)", earlierRank: 1,
         title: "4D-Animal: Freely Reconstructing Animatable 3D Animals from Videos",
         authors: "<em>Shanshan Zhong</em>, Jiawei Peng, Zehan Zheng, Zhongzhan Huang, Wufei Ma, Guofeng Zhang, Qihao Liu, Alan Yuille, Jieneng Chen",
         venue: "WACV 2026",
         links: [
-            { label: "arXiv", url: "https://arxiv.org/abs/2507.10437" },
+            { label: "Paper", url: "https://openaccess.thecvf.com/content/WACV2026/papers/Zhong_4D-Animal_Freely_Reconstructing_Animatable_3D_Animals_from_Videos_WACV_2026_paper.pdf" },
             { label: "Code", url: "https://github.com/zhongshsh/4D-Animal" },
-        ],
-    },
-    {
-        year: 2025,
-        img: "assets/img/publication_preview/liu2025associam.png",
-        title: "AssoCiAm: A Benchmark for Evaluating Association Thinking while Circumventing Ambiguity",
-        authors: "Yifan Liu, Wenkuan Zhao, <em>Shanshan Zhong</em>, Jinghui Qin, Mingfu Liang, Zhongzhan Huang, Wushao Wen",
-        venue: "EMNLP 2025",
-        links: [
-            { label: "arXiv", url: "https://arxiv.org/abs/2509.14171" },
-            { label: "Code", url: "https://github.com/lyf15/AssoCiAm" },
         ],
     },
     {
@@ -108,7 +32,7 @@ const ALL_PUBLICATIONS_DATA = [
         authors: "Zhongzhan Huang*, <em>Shanshan Zhong</em>*, Wushao Wen, Jinghui Qin, Liang Lin",
         venue: "ECCV 2024",
         links: [
-            { label: "arXiv", url: "https://arxiv.org/abs/2304.06345" },
+            { label: "Paper", url: "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/3451_ECCV_2024_paper.php" },
             { label: "Code", url: "https://github.com/zhongshsh/ASR" },
         ],
     },
@@ -130,7 +54,7 @@ const ALL_PUBLICATIONS_DATA = [
         earlier: "MoExtend (ACL SRW’24)", earlierRank: 5,
         title: "MoExtend: Tuning New Experts for Modality and Task Extension",
         authors: "<em>Shanshan Zhong</em>, Shanghua Gao, Zhongzhan Huang, Wushao Wen, Marinka Zitnik, Pan Zhou",
-        venue: "ACL 2024",
+        venue: "ACL 2024 SRW",
         links: [
             { label: "Paper", url: "https://aclanthology.org/2024.acl-srw.53/" },
             { label: "Code", url: "https://github.com/zhongshsh/MoExtend" },
@@ -144,29 +68,8 @@ const ALL_PUBLICATIONS_DATA = [
         authors: "<em>Shanshan Zhong</em>, Zhongzhan Huang, Daifeng Li, Wushao Wen, Jinghui Qin, Liang Lin",
         venue: "WWW 2024",
         links: [
-            { label: "arXiv", url: "https://arxiv.org/abs/2402.11262" },
+            { label: "Paper", url: "https://dl.acm.org/doi/10.1145/3589334.3645553" },
             { label: "Code", url: "https://github.com/Qrange-group/Mirror-Gradient" },
-        ],
-    },
-    {
-        year: 2024,
-        img: "assets/img/publication_preview/huang2024attsolver.png",
-        title: "AttNS: Attention-Inspired Numerical Solving for Limited Data Scenarios",
-        authors: "Zhongzhan Huang, Mingfu Liang, <em>Shanshan Zhong</em>, Liang Lin",
-        venue: "ICML 2024",
-        links: [
-            { label: "Paper", url: "https://openreview.net/forum?id=7RHFdkAkVY" },
-            { label: "Code", url: "https://github.com/dedekinds/NeurVec" },
-        ],
-    },
-    {
-        year: 2023,
-        img: "assets/img/publication_preview/huang2023understanding.png",
-        title: "Understanding Self-attention Mechanism via Dynamical System Perspective",
-        authors: "Zhongzhan Huang, Mingfu Liang, Jinghui Qin, <em>Shanshan Zhong</em>, Liang Lin",
-        venue: "ICCV 2023",
-        links: [
-            { label: "arXiv", url: "https://arxiv.org/abs/2308.09939" },
         ],
     },
     {
@@ -177,7 +80,7 @@ const ALL_PUBLICATIONS_DATA = [
         authors: "<em>Shanshan Zhong</em>, Zhongzhan Huang, Wushao Wen, Zhijing Yang, Jinghui Qin",
         venue: "Neurocomputing 2023",
         links: [
-            { label: "arXiv", url: "https://arxiv.org/abs/2209.05680" },
+            { label: "Paper", url: "https://doi.org/10.1016/j.neucom.2023.126706" },
             { label: "Code", url: "https://github.com/Qrange-group/SEM" },
         ],
     },
@@ -190,7 +93,7 @@ const ALL_PUBLICATIONS_DATA = [
         venue: "ACM MM 2023",
         award: "Oral",
         links: [
-            { label: "arXiv", url: "https://arxiv.org/abs/2305.05189" },
+            { label: "Paper", url: "https://dl.acm.org/doi/10.1145/3581783.3611863" },
             { label: "Code", url: "https://github.com/Qrange-group/SUR-adapter" },
         ],
     },
@@ -203,7 +106,7 @@ const ALL_PUBLICATIONS_DATA = [
         venue: "ICME 2023",
         award: "Oral",
         links: [
-            { label: "arXiv", url: "https://arxiv.org/abs/2305.05200" },
+            { label: "Paper", url: "https://doi.org/10.1109/ICME55011.2023.00351" },
             { label: "Code", url: "https://github.com/Qrange-group/LSAS" },
         ],
     },
@@ -215,7 +118,7 @@ const ALL_PUBLICATIONS_DATA = [
         authors: "<em>Shanshan Zhong</em>, Wushao Wen, Jinghui Qin",
         venue: "MMM 2023",
         links: [
-            { label: "arXiv", url: "https://arxiv.org/abs/2208.10322" },
+            { label: "Paper", url: "https://doi.org/10.1007/978-3-031-27818-1_4" },
             { label: "Code", url: "https://github.com/Qrange-group/SPEM" },
         ],
     },

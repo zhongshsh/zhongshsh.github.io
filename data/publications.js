@@ -23,7 +23,7 @@ const PUBLICATIONS_DATA = [
         venue: "COLM 2026",
         links: [
             { label: "Homepage", url: "https://cxcscmu.github.io/SkillLearnBench/" },
-            { label: "arXiv", url: "https://arxiv.org/abs/2604.20087" },
+            { label: "Paper", url: "https://doi.org/10.52202/087202-0236" },
             { label: "Code", url: "https://github.com/cxcscmu/SkillLearnBench" },
         ],
     },
@@ -35,7 +35,7 @@ const PUBLICATIONS_DATA = [
         venue: "ICML 2026",
         links: [
             { label: "Homepage", url: "https://cxcscmu.github.io/AgentWebBench/" },
-            { label: "arXiv", url: "https://arxiv.org/abs/2604.10938" },
+            { label: "Paper", url: "https://proceedings.mlr.press/v306/zhong26n.html" },
             { label: "Code", url: "https://github.com/cxcscmu/AgentWebBench" },
         ],
     },
@@ -47,7 +47,7 @@ const PUBLICATIONS_DATA = [
         venue: "EMNLP 2026",
         award: "Oral",
         links: [
-            { label: "arXiv", url: "https://arxiv.org/abs/2609.12475" },
+            { label: "Paper", url: "https://aclanthology.org/2026.emnlp-main.1879/" },
             { label: "Code", url: "https://github.com/MilkThink-Lab/ZipBench" },
         ],
     },
@@ -59,7 +59,7 @@ const PUBLICATIONS_DATA = [
         venue: "ACL 2025",
         award: "Outstanding Paper",
         links: [
-            { label: "arXiv", url: "https://arxiv.org/abs/2505.19959" },
+            { label: "Paper", url: "https://aclanthology.org/2025.acl-long.560/" },
             { label: "Code", url: "https://github.com/MilkThink-Lab/MiniLongBench" },
         ],
     },
@@ -71,7 +71,7 @@ const PUBLICATIONS_DATA = [
         venue: "ICLR 2026",
         links: [
             { label: "Homepage", url: "https://zhongshsh.github.io/AutoGEO/" },
-            { label: "arXiv", url: "https://arxiv.org/abs/2510.11438" },
+            { label: "Paper", url: "https://proceedings.iclr.cc/paper_files/paper/2026/hash/dd5dfba659a7ec010414de1c1debdeb4-Abstract-Conference.html" },
             { label: "Code", url: "https://github.com/cxcscmu/AutoGEO" },
         ],
     },
@@ -83,7 +83,7 @@ const PUBLICATIONS_DATA = [
         venue: "IEEE TPAMI 2025",
         links: [
             { label: "Homepage", url: "https://lotbench.github.io/" },
-            { label: "arXiv", url: "https://arxiv.org/abs/2501.15147" },
+            { label: "Paper", url: "https://doi.org/10.1109/TPAMI.2025.3539433" },
         ],
     },
     {
@@ -95,7 +95,7 @@ const PUBLICATIONS_DATA = [
         award: "Featured by MIT Technology Review China",
         awardUrl: "https://mittrchina.com/news/detail/13506",
         links: [
-            { label: "arXiv", url: "https://arxiv.org/abs/2312.02439" },
+            { label: "Paper", url: "https://openaccess.thecvf.com/content/CVPR2024/html/Zhong_Lets_Think_Outside_the_Box_Exploring_Leap-of-Thought_in_Large_Language_CVPR_2024_paper.html" },
             { label: "Code", url: "https://github.com/sail-sg/CLoT" },
         ],
     },

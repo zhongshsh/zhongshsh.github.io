@@ -40,7 +40,7 @@ const PAST_EVENTS_DATA = [
         location: "San Diego, USA",
         note: "Sea breeze, blue skies, and tacos worth coming back for.",
         links: [
-            { label: "NCoTS", url: "https://arxiv.org/abs/2601.11340" },
+            { label: "NCoTS", url: "https://aclanthology.org/2026.findings-acl.1149/" },
         ],
     },
     {
@@ -50,7 +50,7 @@ const PAST_EVENTS_DATA = [
         location: "Bangkok, Thailand",
         note: "My lucky city, with warm nights, bright streets, and good things always happening here.",
         links: [
-            { label: "MoExtend", url: "https://arxiv.org/abs/2408.03511" },
+            { label: "MoExtend", url: "https://aclanthology.org/2024.acl-srw.53/" },
         ],
     },
     {
@@ -70,7 +70,7 @@ const PAST_EVENTS_DATA = [
         location: "Seattle, USA",
         note: "Deep-green parks, the original Starbucks, and the delightfully weird Gum Wall.",
         links: [
-            { label: "CLoT", url: "https://arxiv.org/abs/2312.02439" },
+            { label: "CLoT", url: "https://openaccess.thecvf.com/content/CVPR2024/html/Zhong_Lets_Think_Outside_the_Box_Exploring_Leap-of-Thought_in_Large_Language_CVPR_2024_paper.html" },
         ],
     },
     {
@@ -80,7 +80,7 @@ const PAST_EVENTS_DATA = [
         location: "Singapore",
         note: "Clean, calm, and lush, with mangosteen and durian for a midnight feast.",
         links: [
-            { label: "Mirror Gradient", url: "https://arxiv.org/abs/2402.11262" },
+            { label: "Mirror Gradient", url: "https://dl.acm.org/doi/10.1145/3589334.3645553" },
         ],
     },
 ];

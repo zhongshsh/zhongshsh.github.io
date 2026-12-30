@@ -9,7 +9,7 @@ const EXPERIENCE_DATA = [
         detail: 'Advisors: Prof. <a href="https://www.cs.jhu.edu/~ayuille/" target="_blank">Alan L. Yuille</a> &amp; Dr. <a href="https://scholar.google.com/citations?user=yLYj88sAAAAJ" target="_blank">Jieneng Chen</a>',
         summary: "Explored multimodal modeling for 2D-to-3D understanding, reconstructing animatable 3D animals from monocular videos.",
         outputs: [
-            { label: "4D-Animal (WACV 2026)", url: "https://arxiv.org/abs/2507.10437" },
+            { label: "4D-Animal (WACV 2026)", url: "https://openaccess.thecvf.com/content/WACV2026/papers/Zhong_4D-Animal_Freely_Reconstructing_Animatable_3D_Animals_from_Videos_WACV_2026_paper.pdf" },
         ],
     },
     {
@@ -19,8 +19,8 @@ const EXPERIENCE_DATA = [
         detail: 'Mentors: Prof. <a href="https://panzhous.github.io/" target="_blank">Pan Zhou</a> &amp; Dr. <a href="https://scholar.google.com/citations?user=zW32dXsAAAAJ" target="_blank">Shanghua Gao</a>',
         summary: "Worked on multimodal language models, enhancing their creativity and expanding their modalities.",
         outputs: [
-            { label: "CLoT (CVPR 2024)", url: "https://arxiv.org/abs/2312.02439" },
-            { label: "MoExtend (ACL 2024)", url: "https://arxiv.org/abs/2408.03511" },
+            { label: "CLoT (CVPR 2024)", url: "https://openaccess.thecvf.com/content/CVPR2024/html/Zhong_Lets_Think_Outside_the_Box_Exploring_Leap-of-Thought_in_Large_Language_CVPR_2024_paper.html" },
+            { label: "MoExtend (ACL 2024)", url: "https://aclanthology.org/2024.acl-srw.53/" },
         ],
     },
     {
