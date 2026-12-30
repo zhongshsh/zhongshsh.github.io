@@ -11,7 +11,7 @@ const PUBLICATIONS_DATA = [
         venue: "ICLR 2027",
         links: [
             { label: "Homepage", url: "https://cxcscmu.github.io/IdeaTaste/" },
-            { label: "Paper", url: "https://arxiv.org/pdf/2611.03424" },
+            { label: "Paper", url: "https://arxiv.org/abs/2611.03424" },
             { label: "Code", url: "https://github.com/cxcscmu/IdeaTaste" },
         ],
     },
@@ -23,7 +23,7 @@ const PUBLICATIONS_DATA = [
         venue: "COLM 2026",
         links: [
             { label: "Homepage", url: "https://cxcscmu.github.io/SkillLearnBench/" },
-            { label: "Paper", url: "https://doi.org/10.52202/087202-0236" },
+            { label: "Paper", url: "https://openreview.net/forum?id=ulrZEJrNXA" },
             { label: "Code", url: "https://github.com/cxcscmu/SkillLearnBench" },
         ],
     },

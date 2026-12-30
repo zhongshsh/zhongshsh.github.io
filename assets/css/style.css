@@ -81,6 +81,39 @@ img { max-width: 100%; height: auto; }
     transform: scale(1.08);
 }
 
+/* Back-to-top button (injected by data/theme.js) */
+#back-to-top {
+    position: fixed;
+    right: 16px;
+    bottom: 28px;
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    border: none;
+    background: var(--accent-solid);
+    color: #ffffff;
+    font-size: 1.15rem;
+    cursor: pointer;
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 14px var(--card-shadow);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(10px);
+    transition: opacity 0.25s, visibility 0.25s, transform 0.25s, box-shadow 0.2s;
+}
+#back-to-top.visible {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+#back-to-top:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 18px var(--card-shadow);
+}
+
 /* ============================================================
    Intro Section
    ============================================================ */
@@ -573,6 +606,7 @@ footer {
     .exp-table th { width: auto; display: block; padding-right: 0; }
     .exp-table td { display: block; padding-top: 0; }
     #theme-toggle { top: 10px; right: 10px; width: 34px; height: 34px; }
+    #back-to-top { right: 14px; bottom: 18px; width: 42px; height: 42px; }
 }
 
 /* ============================================================

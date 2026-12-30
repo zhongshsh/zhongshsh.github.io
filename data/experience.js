@@ -9,7 +9,7 @@ const EXPERIENCE_DATA = [
         detail: 'Advisors: Prof. <a href="https://www.cs.jhu.edu/~ayuille/" target="_blank">Alan L. Yuille</a> &amp; Dr. <a href="https://scholar.google.com/citations?user=yLYj88sAAAAJ" target="_blank">Jieneng Chen</a>',
         summary: "Explored multimodal modeling for 2D-to-3D understanding, reconstructing animatable 3D animals from monocular videos.",
         outputs: [
-            { label: "4D-Animal (WACV 2026)", url: "https://openaccess.thecvf.com/content/WACV2026/papers/Zhong_4D-Animal_Freely_Reconstructing_Animatable_3D_Animals_from_Videos_WACV_2026_paper.pdf" },
+            { label: "4D-Animal (WACV 2026)", url: "https://openaccess.thecvf.com/content/WACV2026/html/Zhong_4D-Animal_Freely_Reconstructing_Animatable_3D_Animals_from_Videos_WACV_2026_paper.html" },
         ],
     },
     {

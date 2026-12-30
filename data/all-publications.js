@@ -8,7 +8,7 @@ const ALL_PUBLICATIONS_DATA = [
         authors: "<em>Shanshan Zhong</em>, Jiawei Peng, Zehan Zheng, Zhongzhan Huang, Wufei Ma, Guofeng Zhang, Qihao Liu, Alan Yuille, Jieneng Chen",
         venue: "WACV 2026",
         links: [
-            { label: "Paper", url: "https://openaccess.thecvf.com/content/WACV2026/papers/Zhong_4D-Animal_Freely_Reconstructing_Animatable_3D_Animals_from_Videos_WACV_2026_paper.pdf" },
+            { label: "Paper", url: "https://openaccess.thecvf.com/content/WACV2026/html/Zhong_4D-Animal_Freely_Reconstructing_Animatable_3D_Animals_from_Videos_WACV_2026_paper.html" },
             { label: "Code", url: "https://github.com/zhongshsh/4D-Animal" },
         ],
     },

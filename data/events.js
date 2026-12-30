@@ -1,6 +1,6 @@
 // ---- Upcoming events (chronological, soonest first) ----
 const EVENTS_DATA = [
-    { date: "Apr 2027", text: 'I will be at ICLR 2027 in San Francisco presenting <a href="https://cxcscmu.github.io/IdeaTaste/">IdeaTaste</a>. Feel free to say hi!' },
+    { date: "Apr 2027", text: 'I will be at ICLR 2027 in San Francisco presenting <a href="https://arxiv.org/abs/2611.03424">IdeaTaste</a>. Feel free to say hi!' },
 ];
 
 // ---- Past events (reverse-chronological, most recent first) ----
@@ -30,7 +30,7 @@ const PAST_EVENTS_DATA = [
         location: "San Francisco, USA",
         note: "Fleet Week jets roaring past the Golden Gate, cable cars up steep hills, and a steaming bowl of cioppino.",
         links: [
-            { label: "SkillLearnBench", url: "https://cxcscmu.github.io/SkillLearnBench/" },
+            { label: "SkillLearnBench", url: "https://openreview.net/forum?id=ulrZEJrNXA" },
         ],
     },
     {
@@ -60,7 +60,7 @@ const PAST_EVENTS_DATA = [
         location: "Vienna, Austria",
         note: "Grand old streets, great beer, and a train ticket to Budapest and beyond.",
         links: [
-            { label: "AttNS", url: "https://openreview.net/forum?id=7RHFdkAkVY" },
+            { label: "AttNS", url: "https://proceedings.mlr.press/v235/huang24m.html" },
         ],
     },
     {
