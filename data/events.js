@@ -30,7 +30,7 @@ const PAST_EVENTS_DATA = [
         location: "San Francisco, USA",
         note: "Fleet Week jets roaring past the Golden Gate, cable cars up steep hills, and a steaming bowl of cioppino.",
         links: [
-            { label: "SkillLearnBench", url: "https://openreview.net/forum?id=ulrZEJrNXA" },
+            { label: "SkillLearnBench", url: "https://openreview.net/pdf?id=ulrZEJrNXA" },
         ],
     },
     {

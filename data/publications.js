@@ -23,7 +23,7 @@ const PUBLICATIONS_DATA = [
         venue: "COLM 2026",
         links: [
             { label: "Homepage", url: "https://cxcscmu.github.io/SkillLearnBench/" },
-            { label: "Paper", url: "https://openreview.net/forum?id=ulrZEJrNXA" },
+            { label: "Paper", url: "https://openreview.net/pdf?id=ulrZEJrNXA" },
             { label: "Code", url: "https://github.com/cxcscmu/SkillLearnBench" },
         ],
     },
